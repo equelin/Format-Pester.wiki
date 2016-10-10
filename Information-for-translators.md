@@ -1,4 +1,3 @@
-# Information for translators
 Format-Pester can be used to prepare reports in languages different than English but a language file for your PSCulture/language need to be available.
 
 To translate required strings to your language please
